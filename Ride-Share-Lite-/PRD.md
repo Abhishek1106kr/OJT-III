@@ -361,20 +361,7 @@ export const AuthProvider = ({ children }) => {
 };
 ```
 
-### Creating a Ride
-```typescript
-// src/services/database.ts
-export const createRide = async (rideData) => {
-  const { data, error } = await supabase
-    .from('rides')
-    .insert([rideData])
-    .select()
-    .single();
 
-  if (error) throw error;
-  return data;
-};
-```
 
 ### Searching Rides
 ```typescript
